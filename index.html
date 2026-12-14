@@ -176,7 +176,8 @@ section { padding-block: 72px; }
 @media (max-width: 900px) { .upd-box { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .upd-flow { grid-template-columns: 1fr; } .upd-box { padding: 20px; } }
 
-.price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
+.price-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
+@media (max-width: 1100px) { .price-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .plan { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: grid; gap: 14px; align-content: start; min-width: 0; position: relative; }
 .plan.hot { border-color: var(--cyan); box-shadow: 0 20px 60px -30px rgba(44,196,255,.5); }
 .plan .badge { position: absolute; top: -12px; right: 18px; background: var(--cyan); color: #04121c; font: 700 12px/1 var(--f-mono); letter-spacing: .06em; padding: 6px 10px; border-radius: 999px; }
@@ -533,12 +534,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <div class="cost">ฟรี</div>
           <ul>
             <li>ใช้ได้ทุกความสามารถเหมือนรุ่น Pro</li>
-            <li class="no">ใช้ได้ครั้งละ 4 นาที แล้วปิดเสียง</li>
+            <li class="no">ใช้ได้ครั้งละ 10 นาที แล้วปิดเสียง</li>
             <li class="no">เปิดโปรแกรมใหม่เพื่อลองต่อ</li>
           </ul>
         </article>
         <article class="plan">
-          <h3>Plus</h3>
+          <h3>Standard</h3>
           <p class="who">มิกเซอร์คาราโอเกะมาตรฐาน ใช้กับคาราโอเกะในตัว หรือรับ MIDI จากโปรแกรมคาราโอเกะอื่น</p>
           <div class="cost">300<small>บาท</small></div>
           <ul>
@@ -549,7 +550,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
             <li>VSTi · YouTube · DCA · กีตาร์ / พิณในตัว</li>
             <li>รีโมทมือถือ หน้ามิกเซอร์ + หน้าคาราโอเกะ</li>
             <li class="no">เพิ่ม / ลบแทร็กและกลุ่มไม่ได้</li>
-            <li class="no">ไม่มี K-DRUMS · AI MIX · AI ปรับเสียง · AI กีตาร์</li>
+            <li class="no">ไม่มี K-DRUMS · K-PERCUSSION</li>
+            <li class="no">ไม่มี AI MIX · AI ปรับเสียง · AI กีตาร์</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3>Plus</h3>
+          <p class="who">Standard + กลองชุดในตัว สำหรับคนที่อยากได้เสียงกลองแบบวงจริง</p>
+          <div class="cost">500<small>บาท</small></div>
+          <ul>
+            <li>ทุกอย่างในรุ่น Standard</li>
+            <li>K-DRUMS กลองชุดแยกชิ้น หน้า STAGE</li>
+            <li>K-PERCUSSION คองก้า บองโก้ ฉิ่ง ฉาบ</li>
+            <li>พรีเซ็ตกลองแนวไทย รถแห่ · ลูกทุ่ง · หมอลำซิ่ง</li>
+            <li class="no">มิกเซอร์มาตรฐาน 16 แทร็ก (เพิ่ม / ลบไม่ได้)</li>
+            <li class="no">ไม่มี AI MIX · AI ปรับเสียง · AI กีตาร์</li>
           </ul>
         </article>
         <article class="plan hot">
@@ -558,11 +573,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <p class="who">ทุกความสามารถของ K-MIXER LITE สำหรับร้านคาราโอเกะและวงดนตรี</p>
           <div class="cost">800<small>บาท</small></div>
           <ul>
-            <li>ทุกอย่างในรุ่น Plus</li>
+            <li>ทุกอย่างในรุ่น Plus (รวมกลองชุด K-DRUMS / K-PERCUSSION)</li>
             <li>แทร็กเสียง / ช่อง MIDI สูงสุด 100</li>
             <li>เพิ่ม / ลบแทร็ก โปรเจกต์ว่าง และเทมเพลต</li>
             <li>SoundFont ไม่จำกัด · GROUP bus 25 ก้าน</li>
-            <li>K-DRUMS กลองชุดในตัว · K-PERCUSSION</li>
             <li>AI MIX · AI ตั้ง Gain · AI ปรับเสียง · AI บอร์ด FX</li>
             <li>AI กีตาร์ แยกโซโล่ / ริทึมแตก</li>
           </ul>
